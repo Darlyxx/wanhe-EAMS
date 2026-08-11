@@ -1,2 +1,0 @@
-# wanhe-EAMS
-test project
